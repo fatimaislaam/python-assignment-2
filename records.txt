@@ -1,0 +1,8 @@
+Amina;Programming;completed;100;PRG-101
+Daniyar;Languages;ongoing;40;LNG-201
+Amina;Languages;ongoing;72.5;LNG-202
+Timur;Programming;ongoing;18;PRG-102
+Aliya;Design;completed;100;DSN-301
+Daniyar;Programming;completed;100;PRG-103
+Madina;Languages;ongoing;0.0;LNG-203
+Timur;Design;ongoing;80.0;DSN-302

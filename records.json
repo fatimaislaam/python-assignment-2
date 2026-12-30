@@ -1,0 +1,65 @@
+[
+    {
+        "name": "Amina",
+        "category": "Programming",
+        "status": "completed",
+        "value": 100.0,
+        "code": "PRG-101"
+    },
+    {
+        "name": "Daniyar",
+        "category": "Languages",
+        "status": "ongoing",
+        "value": 40.0,
+        "code": "LNG-201"
+    },
+    {
+        "name": "Amina",
+        "category": "Languages",
+        "status": "ongoing",
+        "value": 72.5,
+        "code": "LNG-202"
+    },
+    {
+        "name": "Timur",
+        "category": "Programming",
+        "status": "ongoing",
+        "value": 18.0,
+        "code": "PRG-102"
+    },
+    {
+        "name": "Aliya",
+        "category": "Design",
+        "status": "completed",
+        "value": 100.0,
+        "code": "DSN-301"
+    },
+    {
+        "name": "Daniyar",
+        "category": "Programming",
+        "status": "completed",
+        "value": 100.0,
+        "code": "PRG-103"
+    },
+    {
+        "name": "Madina",
+        "category": "Languages",
+        "status": "ongoing",
+        "value": 0.0,
+        "code": "LNG-203"
+    },
+    {
+        "name": "Timur",
+        "category": "Design",
+        "status": "ongoing",
+        "value": 80.0,
+        "code": "DSN-302"
+    },
+    {
+        "name": "Amina",
+        "category": "Design",
+        "status": "ongoing",
+        "value": 91.0,
+        "code": "DSN-303"
+    }
+]

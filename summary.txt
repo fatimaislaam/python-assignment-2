@@ -1,0 +1,6 @@
+Topic: Online learning (course enrollments)
+Unit: course progress, %
+Number of records: 5
+Total progress: 330.50%
+Smallest progress: 18.00%
+Largest progress: 100.00%
